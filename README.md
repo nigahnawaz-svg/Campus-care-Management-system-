@@ -28,8 +28,8 @@ Students often need to report university issues such as IT problems, library mat
 
 The SQLite database `helpdesk.db` is created automatically when the app starts. Keep `app.py`, `templates/` and `static/` together in the same folder.
 
-## Suggested project presentation
-**Project title:** University Helpdesk Management System Using Data Structures
+
+**Project title:** Campus Care Management System Using Data Structures
 
 **Problem statement:** University students need a simple and organized way to report service problems and track whether they are pending or resolved.
 
