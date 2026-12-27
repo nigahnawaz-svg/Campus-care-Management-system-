@@ -1,4 +1,4 @@
-# University Helpdesk — DSA Project
+# Campus Care Management syetem— DSA Project
 
 ## Real-life problem
 Students often need to report university issues such as IT problems, library matters, transport, fees or classroom maintenance. This web app lets students submit tickets and lets a helpdesk operator search, sort, resolve and track them.
