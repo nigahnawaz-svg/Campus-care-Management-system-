@@ -41,7 +41,7 @@ The SQLite database `helpdesk.db` is created automatically when the app starts. 
 - Sort tickets using selection sort.
 - Show recently resolved tickets using stack (LIFO).
 
-**How to demonstrate in viva:**
+
 1. Submit three tickets with different categories.
 2. Show that pending tickets appear in queue order.
 3. Click “BST find” for a ticket ID.
@@ -49,5 +49,3 @@ The SQLite database `helpdesk.db` is created automatically when the app starts. 
 5. Sort by priority or student.
 6. Resolve one ticket and show it at the top of the resolved stack.
 
-## Important note for academic explanation
-This is a learning project. The queue and stack views are reconstructed from the saved ticket records each time the page loads. The BST is also built from database records before a ticket-ID search. For a larger production system, authentication, role permissions, stronger validation and more efficient database indexing should be added.
